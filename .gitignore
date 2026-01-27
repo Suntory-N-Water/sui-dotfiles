@@ -1,0 +1,11 @@
+# chezmoi
+.chezmoitemplates/
+.chezmoidata.yaml
+.chezmoidata.toml
+.chezmoidata.json
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
